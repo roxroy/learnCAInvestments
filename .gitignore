@@ -1,0 +1,12 @@
+# Personal notes — keep your real financial data OUT of version control
+personal/
+*.private.md
+my-*.md
+notes-personal*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
